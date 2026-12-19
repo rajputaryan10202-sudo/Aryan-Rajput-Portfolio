@@ -1,0 +1,43 @@
+build-image version: 68138673d9c15dfacf49b185c032f01630de8210 (noble-new-builds)
+buildbot version: 5fbc910911ab627bd228c3352e36f2ec53c5455e
+Fetching cached dependencies
+Failed to fetch cache, continuing with build
+Starting to prepare the repo for build
+No cached dependencies found. Cloning fresh repo
+git clone --filter=blob:none https://github.com/rajputaryan10202-sudo/Aryan-Rajput-Portfolio
+Preparing Git Reference refs/heads/main
+Installing dependencies
+mise by @jdx – installing 1 tool
+mise ⇢ python@3.14.3  7ms · already installed
+mise ████████████████ 1/1 · installed 0 tools · 1 already installed in 8ms
+mise ~/.config/mise/config.toml tools: python@3.14.3
+mise by @jdx – installing 1 tool
+mise ⇢ ruby@3.4.13  3ms · already installed
+mise ████████████████ 1/1 · installed 0 tools · 1 already installed in 4ms
+mise ~/.config/mise/config.toml tools: ruby@3.4.13
+mise by @jdx – installing 1 tool
+mise ⇢ go@1.26.2  3ms · already installed
+mise ████████████████ 1/1 · installed 0 tools · 1 already installed in 4ms
+mise ~/.config/mise/config.toml tools: go@1.26.2
+v24.24.0 is already installed.
+Now using node v24.24.0 (npm v11.21.3)
+Enabling Node.js Corepack
+Successfully installed dependencies
+Detected 0 framework(s)
+No build steps found, continuing to publishing
+Starting to deploy site from '/'
+Calculating files to upload
+Starting post processing
+Skipping form detection
+Post processing - header rules
+Post processing - redirect rules
+Post processing done
+Section completed: postprocessing
+1 new file(s) to upload
+0 new function(s) to upload
+Section completed: deploying
+Section completed: building
+Uploading cache of size 3.6KB
+Section completed: cleanup
+Finished processing build request in 3.638s
+Site is live ✨
